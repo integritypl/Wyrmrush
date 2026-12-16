@@ -1,7 +1,5 @@
 # Wyrmrush
 
-A small lane-pushing hero battle game that runs in the browser.
+A tower defence game for phones. Build towers along the path and hold the keep against the dragon brood.
 
-Play: https://integritypl.github.io/Wyrmrush/
-
-On iPhone, open the link in Safari, tap Share, then Add to Home Screen. The home-screen icon opens the game full screen.
+Play at https://integritypl.github.io/Wyrmrush/ and add it to your Home Screen to play full screen.
