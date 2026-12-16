@@ -3,7 +3,7 @@
   "short_name": "Wyrmrush",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
+  "display": "standalone",
   "orientation": "landscape",
   "background_color": "#14181f",
   "theme_color": "#14181f",
